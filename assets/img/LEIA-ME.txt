@@ -1,0 +1,4 @@
+Coloque aqui as fotografias (JPG, ~2000px de largura) com estes nomes:
+hero.jpg, marca.jpg, lavagem-simples.jpg, lavagem-completa.jpg, plasticos.jpg,
+motos.jpg, carros.jpg, caminhonetes.jpg, contato.jpg
+Enquanto não existirem, o site mostra um fundo grafite no lugar.
