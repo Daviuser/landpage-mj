@@ -18,12 +18,11 @@
   <a class="logo" href="#inicio" aria-label="MJ Estética Automotiva — início"><img src="assets/logo.png" alt="MJ Estética Automotiva" width="108" height="52"></a>
   <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><i></i><i></i></button>
   <nav id="nav" aria-label="Principal"><ul>
-    <li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#veiculos">Veículos</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#contato">Contato</a></li>
+    <li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#veiculos">Veículos</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#contato">Contato</a></li>
   </ul></nav>
 </header>
 <main id="main">
 <section class="hero" id="inicio">
-  <div class="ph"><img src="assets/img/hero.jpg" alt="Carro com pintura impecável sob iluminação lateral" fetchpriority="high" onerror="this.remove()"></div>
   <div>
     <div class="eyebrow" data-i>Automotive care</div>
     <h1 style="margin-top:22px"><span class="ln"><span>Seu veículo.</span></span><span class="ln"><span>Em outro</span></span><span class="ln"><span class="o">nível.</span></span></h1>
@@ -41,25 +40,36 @@
     <p>Do cuidado diário ao acabamento dos detalhes, cada serviço ? uma oportunidade de valorizar a aparência do seu veículo.</p>
     <div class="num">SERRA BRANCA ? SANTALUZ, BA</div>
   </div>
-  <div class="ph" data-mask><img src="assets/img/marca.jpg" alt="Detalhe de pintura automotiva com reflexos" loading="lazy" onerror="this.remove()"><span class="tag">Foto: marca.jpg</span></div>
 </section>
 
 <section class="serv" id="servicos">
   <div class="head"><div><div class="eyebrow">Serviços</div><h2 data-split>O que fazemos</h2></div><p>Consulte valores e disponibilidade diretamente pelo WhatsApp.</p></div>
-  <article class="sv"><div class="ph" data-mask><img src="assets/img/lavagem-simples.jpg" alt="Ve?culo em lavagem cuidadosa com espuma e gotas de água" loading="lazy" onerror="this.remove()"><span class="tag">Foto: lavagem-simples.jpg</span></div>
+  <article class="sv">
     <div class="tx"><span class="n" aria-hidden="true">01</span><h3>Lavagem simples</h3><p>O cuidado essencial para manter seu veículo limpo e bem apresentado no dia a dia.</p><a class="btn" data-wa="Lavagem simples" href="#">Solicitar orçamento</a></div></article>
-  <article class="sv"><div class="ph" data-mask><img src="assets/img/lavagem-completa.jpg" alt="Ve?culo limpo com reflexos na pintura" loading="lazy" onerror="this.remove()"><span class="tag">Foto: lavagem-completa.jpg</span></div>
+  <article class="sv">
     <div class="tx"><span class="n" aria-hidden="true">02</span><h3>Lavagem completa</h3><p>Uma limpeza mais abrangente, com atenção aos detalhes para renovar a aparência do veículo.</p><a class="btn" data-wa="Lavagem completa" href="#">Solicitar orçamento</a></div></article>
-  <article class="sv"><div class="ph" data-mask><img src="assets/img/plasticos.jpg" alt="Detalhe de pl?stico automotivo revitalizado" loading="lazy" onerror="this.remove()"><span class="tag">Foto: plasticos.jpg</span></div>
+  <article class="sv">
     <div class="tx"><span class="n" aria-hidden="true">03</span><h3>Revitalização de plásticos</h3><p>Realce a aparência dos plásticos externos e proporcione um acabamento visual mais uniforme.</p><a class="btn" data-wa="Revitalização de plásticos" href="#">Solicitar orçamento</a></div></article>
+</section>
+
+<section class="portfolio" id="resultados">
+  <div class="head"><div><div class="eyebrow">Trabalho real</div><h2 data-split>Antes e depois</h2></div><p>Revitalização do acabamento interno da porta.</p></div>
+  <div class="videos">
+    <figure class="video-card"><div class="video-frame"><video controls preload="metadata" playsinline poster="assets/img/detalhe-porta-02.jpeg"><source src="assets/img/video-02.mp4" type="video/mp4">Seu navegador não suporta vídeo.</video><span class="video-label">Antes</span></div><figcaption>Antes <span>Vídeo de 8 segundos</span></figcaption></figure>
+    <figure class="video-card"><div class="video-frame"><video controls preload="metadata" playsinline poster="assets/img/detalhe-porta-01.jpeg"><source src="assets/img/video-01.mp4" type="video/mp4">Seu navegador não suporta vídeo.</video><span class="video-label">Depois</span></div><figcaption>Depois <span>Vídeo de 12 segundos</span></figcaption></figure>
+  </div>
+  <div class="photo-grid" aria-label="Fotos do acabamento da porta">
+    <figure><img src="assets/img/detalhe-porta-01.jpeg" alt="Detalhe do acabamento e da maçaneta da porta do carro" loading="lazy"><figcaption>Detalhe do acabamento</figcaption></figure>
+    <figure><img src="assets/img/detalhe-porta-02.jpeg" alt="Visão ampla do acabamento da porta do carro" loading="lazy"><figcaption>Visão geral da porta</figcaption></figure>
+  </div>
 </section>
 
 <section class="veh" id="veiculos">
   <div class="head"><div><div class="eyebrow">Veículos atendidos</div><h2 data-split>Para tudo que anda.</h2></div></div>
   <div class="vg">
-    <a href="#contato" data-wa="Moto"><div class="ph"><img src="assets/img/motos.jpg" alt="Moto esportiva" loading="lazy" onerror="this.remove()"></div><h3><small>01</small>Motos</h3></a>
-    <a href="#contato" data-wa="Carro"><div class="ph"><img src="assets/img/carros.jpg" alt="Carro com pintura brilhante" loading="lazy" onerror="this.remove()"></div><h3><small>02</small>Carros</h3></a>
-    <a href="#contato" data-wa="Caminhonete"><div class="ph"><img src="assets/img/caminhonetes.jpg" alt="Caminhonete" loading="lazy" onerror="this.remove()"></div><h3><small>03</small>Caminhonetes</h3></a>
+    <a href="#contato" data-wa="Moto"><h3><small>01</small>Motos</h3><span>Limpeza e cuidado para cada detalhe.</span></a>
+    <a href="#contato" data-wa="Carro"><h3><small>02</small>Carros</h3><span>Acabamento caprichado por dentro e por fora.</span></a>
+    <a href="#contato" data-wa="Caminhonete"><h3><small>03</small>Caminhonetes</h3><span>Tratamento cuidadoso para veiculos maiores.</span></a>
   </div>
 </section>
 
@@ -74,7 +84,6 @@
 </section>
 
 <section class="fin" id="contato">
-  <div class="ph"><img src="assets/img/contato.jpg" alt="Detalhe de acabamento automotivo" loading="lazy" onerror="this.remove()"></div>
   <div class="eyebrow">Contato</div>
   <h2 data-split>Seu próximo cuidado <span class="o">começa aqui.</span></h2>
   <p>Atendimento para motos, carros e caminhonetes em Serra Branca, Santaluz — BA. Entre em contato para consultar serviços, valores e disponibilidade.</p>
@@ -83,7 +92,7 @@
 </main>
 <footer>
   <div><img src="assets/logo.png" alt="MJ Estética Automotiva" width="116" height="56"><p style="margin-top:14px">Serra Branca, Santaluz — BA</p></div>
-  <div><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#veiculos">Veículos</a></li><li><a href="#diferenciais">Diferenciais</a></li></ul></div>
+  <div><h4>Navegação</h4><ul><li><a href="#inicio">Início</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#resultados">Resultados</a></li><li><a href="#veiculos">Veículos</a></li><li><a href="#diferenciais">Diferenciais</a></li></ul></div>
   <div><h4>Serviços</h4><ul><li>Lavagem simples</li><li>Lavagem completa</li><li>Revitalização de plásticos</li></ul></div>
   <div><h4>Contato</h4><ul><li><a data-wa href="#">WhatsApp +55 75 98101-4188</a></li></ul></div>
   <div class="copy">© <span id="yr"></span> MJ Estética Automotiva. Todos os direitos reservados.</div>
