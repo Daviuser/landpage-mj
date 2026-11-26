@@ -45,12 +45,20 @@ menuButton.addEventListener("click", () => {
 nav.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", () => setMenuOpen(false));
 });
+nav.addEventListener("click", (event) => {
+  if (event.target === nav) setMenuOpen(false);
+});
 window.addEventListener("keydown", (event) => {
   if (event.key === "Escape") setMenuOpen(false);
 });
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 900 && nav.classList.contains("open")) {
+    setMenuOpen(false);
+  }
+});
 
 const navLinks = [...nav.querySelectorAll("a")];
-const sectionIds = ["inicio", "servicos", "veiculos", "diferenciais", "contato"];
+const sectionIds = ["inicio", "servicos", "resultados", "veiculos", "diferenciais", "contato"];
 
 sectionIds.forEach((id) => {
   const section = document.getElementById(id);
